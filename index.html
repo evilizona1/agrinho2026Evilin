@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protetores da Biodiversidade - Agrinho 2026</title>
+    <!-- Link que conecta o HTML ao arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <p>Agrinho Paraná 2026</p>
+        <h1>Guardiões da Biodiversidade</h1>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Produzir com Equilíbrio</h2>
+            <p>O futuro da agricultura paranaense depende da nossa capacidade de proteger quem nos ajuda a produzir. Descubra como a tecnologia e os inimigos naturais combatem pragas e protegem o ecossistema sem o uso excessivo de produtos químicos.</p>
+        </section>
+
+        <section class="grid-container">
+            <!-- CARD 1: ABELHAS -->
+            <div class="card">
+                <div class="card-header-abelha">
+                    <span>🐝</span> Protetores dos Polinizadores
+                </div>
+                <div class="card-body">
+                    <h3>Preservação das Abelhas</h3>
+                    <p>As abelhas e outros insetos benéficos são responsáveis pela polinização de grande parte das culturas agrícolas, aumentando o peso e a qualidade dos frutos.</p>
+                    <ul>
+                        <li>Manutenção de corredores ecológicos.</li>
+                        <li>Construção de hotéis de abelhas nativas.</li>
+                        <li>Aumento real da produtividade no campo.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CARD 2: CONTROLE BIOLÓGICO -->
+            <div class="card">
+                <div class="card-header-vespa">
+                    <span>🦟</span> Controle Biológico Eficaz
+                </div>
+                <div class="card-body">
+                    <h3>Inimigos Naturais das Pragas</h3>
+                    <p>O uso de pequenas vespas (como a <em>Trichogramma</em>) funciona como um alvo cirúrgico. Elas eliminam os ovos das lagartas antes mesmo que elas nasçam e destruam as folhas.</p>
+                    <ul>
+                        <li>Zero impacto residual nos alimentos.</li>
+                        <li>Proteção total da fauna e dos rios locais.</li>
+                        <li>Redução drástica de custos na lavoura.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ÁREA DE INTERATIVIDADE -->
+        <section class="simulador-box">
+            <h2>Simulador de Equilíbrio Biológico</h2>
+            <p>Clique no botão abaixo para simular a soltura de vespas benéficas na lavoura infestada por lagartas.</p>
+            <button class="btn-acao" onclick="simularControle()">Soltar Vespas Benéficas</button>
+            <p id="mensagem-alerta"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Programando o Futuro Sustentável do Paraná</p>
+    </footer>
+
+    <script>
+        // Função para dar dinamismo ao simulador na página
+        function simularControle() {
+            const mensagem = document.getElementById("mensagem-alerta");
+            mensagem.innerHTML = "🔄 Processando liberação de vespas... Aguarde.";
+            
+            setTimeout(() => {
+                mensagem.innerHTML = "✨ Sucesso! As vespas eliminaram as lagartas. Produtividade máxima atingida protegendo a natureza!";
+            }, 1500);
+        }
+    </script>
+
+</body>
+</html>
